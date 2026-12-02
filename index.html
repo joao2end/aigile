@@ -360,7 +360,12 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
 .ai-rule h4 { font-size: 15px; font-weight: 600; letter-spacing: -0.01em; }
 .ai-rule p { font-size: 15px; color: var(--ink-2); margin-top: 6px; }
 .ai-rule .does p { color: color-mix(in oklch, var(--ink) 78%, var(--accent)); }
+.hub-try { margin-top: 48px; display: grid; grid-template-columns: minmax(0, 1.4fr) auto; gap: 24px 48px; align-items: center; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: 26px 28px; }
+.hub-try h3 { font-size: 20px; }
+.hub-try p { color: var(--ink-2); margin-top: 8px; font-size: 15.5px; max-width: 46em; }
+.hub-try .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
 @media (max-width: 960px) {
+  .hub-try { grid-template-columns: minmax(0, 1fr); }
   .hub-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .conn { display: flex; justify-content: center; }
   .conn div { display: none; }
@@ -804,6 +809,17 @@ footer a { color: oklch(0.82 0.02 235); }
       <div class="ai-rule">
         <div class="does rv"><h4>A IA guarda, consulta, prepara e avisa</h4><p>Toda resposta cita o registro de onde saiu. Quando não há registro, ela diz que não há, em vez de supor.</p></div>
         <div class="doesnt rv"><h4>A IA não decide, não aprova e não aceita</h4><p>Cada registro leva o nome de quem está falando com o hub, e ninguém age em nome de outra pessoa. Uma decisão tomada no corredor só vale quando está registrada.</p></div>
+      </div>
+
+      <div class="hub-try rv">
+        <div>
+          <h3>Teste o hub sugerido</h3>
+          <p>Há uma demonstração no ar com um time fictício e uma semana de trabalho registrada. Entre como alguém do time ou como o cliente e veja o laço, os ritos, o histórico e as ferramentas. Os dados voltam ao estado inicial todo dia. O guia explica as peças, os servidores MCP, as contas e os dados, e mostra como instalar o seu.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-primary" href="https://aigile-hub.2-end.online">Testar o hub <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="https://aigile-hub.2-end.online/guia/">Como o hub funciona</a>
+        </div>
       </div>
     </div>
   </section>
